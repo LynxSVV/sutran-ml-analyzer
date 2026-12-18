@@ -1,0 +1,6 @@
+SUTRAN_ML_ANALYZER_AZURE_CORREGIDO.zip
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
